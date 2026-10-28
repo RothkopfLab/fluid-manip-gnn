@@ -1,0 +1,21 @@
+[project]
+name = "fluid-manip-gnn"
+version = "0.1.0"
+requires-python = ">=3.11.9"
+dependencies = [
+    "absl-py>=2.5.1",
+    "dm-haiku==0.0.12",
+    "dm-tree==0.1.8",
+    "h5py==3.11.0",
+    "jax[cuda12]==0.4.31",
+    "jraph==0.0.6.dev0",
+    "numpy>=2.4.6",
+    "open3d==0.18.0",
+    "optax>=0.2.5",
+    "pyqt5>=5.15.11",
+    "scikit-learn>=1.9.1",
+    "scipy>=1.17.1",
+    "tensorboardx==2.6.2.2",
+    "torch==2.4.1",
+    "vispy==0.14.3",
+]
